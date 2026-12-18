@@ -20,7 +20,7 @@ export default function Accueil() {
                 <div className="absolute inset-0 z-0 bg-gradient-to-b from-black/70 via-black/45 to-black/10 pointer-events-none" aria-hidden="true" />
 
                 <div className="relative z-10 pt-6 pb-10 text-center px-4">
-                    <div className="md:w-lg w-xs md:h-55 place-items-center  mx-auto mt-15">
+                    <div className="w-full max-w-xs md:max-w-lg md:h-55 place-items-center  mx-auto mt-15">
                         <Image
                             src="/urbanite.png"
                             alt="Urbanités"

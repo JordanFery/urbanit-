@@ -21,6 +21,8 @@ export const metadata = {
   },
   description,
   alternates: { canonical: "/" },
+  // Vérification de propriété Google Search Console
+  verification: { google: "-T_hPgIZfnRz_fZqiw-nniFWBvwSdUd9jIvoqr1IKjw" },
   openGraph: {
     type: "website",
     locale: "fr_FR",
