@@ -1,6 +1,8 @@
 import { Poppins } from "next/font/google";
 import "./globals.css";
 import "./index.css";
+import { SITE_URL } from "@/lib/site";
+import CookieConsent from "@/components/cookieConsent";
 
 const poppins = Poppins({
   subsets: ['latin'],
@@ -8,9 +10,26 @@ const poppins = Poppins({
   display: 'swap',
 })
 
+const description =
+  "URBANITÉS, résidence neuve à Montpellier, quartier de la Pompignane : logements à vendre à l'angle de l'avenue Alphonse Juin et de la rue Marie Durand, proches des écoles, commerces et transports.";
+
 export const metadata = {
-  title: "URBANITÉS",
-  description: "Urbanités est une présentation de résidence par promoteur immobilier",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "URBANITÉS – Résidence neuve à Montpellier Pompignane",
+    template: "%s | URBANITÉS Montpellier",
+  },
+  description,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: "/",
+    siteName: "URBANITÉS",
+    title: "URBANITÉS – Résidence neuve à Montpellier Pompignane",
+    description,
+    images: [{ url: "/Batiment.jpg", width: 2000, height: 2000, alt: "Perspective de la résidence URBANITÉS" }],
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -20,6 +39,7 @@ export default function RootLayout({ children }) {
         className='antialiased'
       >
         {children}
+        <CookieConsent />
       </body>
     </html>
   );

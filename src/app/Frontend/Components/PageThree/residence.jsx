@@ -43,7 +43,7 @@ export default function Residence() {
 
             <div className="flex flex-col md:col-start-4 col-start-1 col-span-6 md:col-span-2 text-[var(--color-font)] md:pl-10 px-4 md:px-0">
 
-                <h1 className="text-[var(--color-title)] font-semibold md:text-5xl text-3xl mr-auto mt-12 pb-12">Une Résidence aux multiples atouts</h1>
+                <h2 className="text-[var(--color-title)] font-semibold md:text-5xl text-3xl mr-auto mt-12 pb-12">Une Résidence aux multiples atouts</h2>
 
 
                 <div className="flex flex-row text-center w-full mt-2 justify-between ">
@@ -70,7 +70,7 @@ export default function Residence() {
 
                 </div>
                 <div className=" mb-10">
-                    <h2 className="text-4xl mt-12 mb-4 italic text-[var(--color-font)] ">Le mot de l'architecte</h2>
+                    <h3 className="text-4xl mt-12 mb-4 italic text-[var(--color-font)] ">Le mot de l'architecte</h3>
                     <p className="italic text-justify">« Nous avons conjugué la fabrique d’une séquence urbaine centrale du quartier de la Pompignane à la fabrique des conditions indispensables aux plaisirs d’habiter.
                         C’est toutes les urbanités que le projet a convoquées. Toutes ces attentions et politesses que l’on aime voir et retrouver dans son quartier, dans sa rue, au pied de son immeuble, et puis celles qui permettent à chacun, une fois la porte franchie, de se sentir "chez soi".
                         Nous avons veillé à rendre la vie en commun attrayante et enrichissante dans des espaces à partager, en cœur d’îlot ou en toiture terrasse, et à offrir aux logements les qualités domestiques et appropriatives de la maison individuelle. Les logements répondent à la diversité des manières d’habiter et s’accompagnent d’extérieurs privatifs généreux et multiples pour tous et pour chacun. »

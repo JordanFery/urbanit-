@@ -20,7 +20,7 @@ export default function Quartier() {
 
                 <div className="flex flex-col justify-between col-span-1 items-start text-[var(--color-font)]">
 
-                    <h1 className="text-[var(--color-title)] font-semibold md:text-5xl text-3xl mr-auto mt-12">Un quartier dynamique et familial</h1>
+                    <h2 className="text-[var(--color-title)] font-semibold md:text-5xl text-3xl mr-auto mt-12">Un quartier dynamique et familial</h2>
 
                     <p className="py-4 text-justify">À Montpellier, le quartier de la Pompignane est un quartier résidentiel en pleine évolution, la ville le transforme pour en faire un lieu de vie urbain, vert et durable.
                     </p>

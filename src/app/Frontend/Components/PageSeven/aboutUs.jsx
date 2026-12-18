@@ -8,7 +8,7 @@ export default function AboutUs() {
 
             <div className="col-span-6 md:col-span-2 md:col-start-2">
 
-                <h1 className="text-[var(--color-title)] font-semibold md:text-5xl text-3xl mr-auto my-12">Qui sommes-nous ?</h1>
+                <h2 className="text-[var(--color-title)] font-semibold md:text-5xl text-3xl mr-auto my-12">Qui sommes-nous ?</h2>
 
 
                 <p className="text-[var(--color-font)] text-justify">

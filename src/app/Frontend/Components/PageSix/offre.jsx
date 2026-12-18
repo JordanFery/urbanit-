@@ -5,9 +5,9 @@ export default function Offre() {
     return (
         <section id="prestation" className="bg-[var(--color-bg1)] text-[var(--color-font)] w-full py-16 px-4 scroll-mt-14">
             <div className="max-w-6xl mx-auto text-center">
-                <h1 className="text-[var(--color-title)] font-bold text-4xl md:text-5xl mb-10">
+                <h2 className="text-[var(--color-title)] font-bold text-4xl md:text-5xl mb-10">
                     Habiter ou Investir
-                </h1>
+                </h2>
 
                 <p className="text-xl font-medium mb-12 max-w-2xl mx-auto">
                     Plusieurs types d'accession vous sont proposés pour faciliter votre projet immobilier.
@@ -16,9 +16,9 @@ export default function Offre() {
                 <div className="grid md:grid-cols-2 gap-10">
                     <div className="bg-white/50 rounded-2xl p-8 shadow-md flex flex-col justify-between">
                         <div className="mb-6">
-                            <h2 className="text-2xl font-semibold mb-3 text-left">
+                            <h3 className="text-2xl font-semibold mb-3 text-left">
                                 Accession BRS (bail réel solidaire)
-                            </h2>
+                            </h3>
                             <p className="text-left text-base text-[var(--color-font)]">
                                 Réduisez le coût d'achat de votre logement grâce au Bail Réel Solidaire.
                             </p>
@@ -54,9 +54,9 @@ export default function Offre() {
                     {/* TVA 5.5% */}
                     <div className="bg-white/50 rounded-2xl p-8 shadow-md flex flex-col justify-between">
                         <div className="mb-6">
-                            <h2 className="text-2xl font-semibold mb-3 text-left">
+                            <h3 className="text-2xl font-semibold mb-3 text-left">
                                 Accession TVA 5.5%
-                            </h2>
+                            </h3>
                             <p className="text-left text-base text-[var(--color-font)]">
                                 Bénéficiez d’un taux réduit (sous conditions de ressources).
                             </p>
