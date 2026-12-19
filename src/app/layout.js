@@ -22,7 +22,7 @@ export const metadata = {
   description,
   alternates: { canonical: "/" },
   // Vérification de propriété Google Search Console
-  verification: { google: "-T_hPgIZfnRz_fZqiw-nniFWBvwSdUd9jIvoqr1IKjw" },
+  verification: { google: "zf4kqu_T1a8xeBZNL4yfKFa2XZ-6f39j09Bk3Mm_zrE" },
   openGraph: {
     type: "website",
     locale: "fr_FR",
